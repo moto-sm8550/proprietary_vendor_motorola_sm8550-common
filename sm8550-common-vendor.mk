@@ -481,6 +481,7 @@ PRODUCT_PACKAGES += \
     libnetmgrportutils \
     libnetmgrxfrmutils \
     libnlnetmgr \
+    liboemcrypto \
     libops \
     libos \
     libpal_net_if \
