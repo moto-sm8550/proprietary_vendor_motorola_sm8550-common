@@ -257,7 +257,6 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@1.1-impl-qti \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.gnss-aidl-impl-qti \
-    audio.primary.kalama \
     audio_radar.primary.default \
     motorola.hardware.audio.radar@1.0-impl \
     vendor.qti.esepowermanager@1.1-impl \
@@ -340,8 +339,6 @@ PRODUCT_PACKAGES += \
     libadropbox \
     libadsp_default_listener \
     libadsprpc \
-    libagm \
-    libar-pal \
     libaualgo_ainr_component \
     libaualgo_ainr_wrapper \
     libaualgo_arp_component \
@@ -350,7 +347,6 @@ PRODUCT_PACKAGES += \
     libaualgo_azp_wrapper \
     libaualgo_foundation \
     libaualgo_sst_component \
-    libaudio_log_utils \
     libbacklight-calib \
     libbatching \
     libbluetooth_audio_session_aidl_qti \
@@ -755,7 +751,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.dsp@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
-    vendor.qti.hardware.pal@1.0-impl \
     vendor.qti.hardware.qccsyshal@1.0_vendor \
     vendor.qti.hardware.qccsyshal@1.1_vendor \
     vendor.qti.hardware.qccsyshal@1.2_vendor \
